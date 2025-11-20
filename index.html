@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio Builder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <div class="left">
+
+        <h2>Create Your Portfolio</h2>
+
+        <label>Name</label>
+        <input type="text" id="nameInput" placeholder="Your Name">
+
+        <label>Role</label>
+        <input type="text" id="roleInput" placeholder="Web Developer">
+
+        <label>About</label>
+        <textarea id="aboutInput" placeholder="About yourself"></textarea>
+
+        <label>Skills (comma separated)</label>
+        <input type="text" id="skillsInput" placeholder="HTML, CSS, JS">
+
+        <label>Projects (comma separated)</label>
+        <input type="text" id="projectsInput" placeholder="Portfolio, Ecommerce etc">
+
+        <div style="margin-top:15px;">
+            <button onclick="updatePreview()">Update</button>
+            <button onclick="downloadPortfolio()" class="downloadBtn">Download</button>
+        </div>
+
+    </div>
+
+    <div class="right">
+
+        <div id="template">
+            <h1 id="prevName">Your Name</h1>
+            <h3 id="prevRole">Your Role</h3>
+
+            <p id="prevAbout">Short description will appear here.</p>
+
+            <h2>Skills</h2>
+            <ul id="prevSkills"></ul>
+
+            <h2>Projects</h2>
+            <ul id="prevProjects"></ul>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

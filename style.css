@@ -1,0 +1,62 @@
+body{
+    margin:0;
+    padding:0;
+    background:#f1f1f1;
+    font-family: Arial;
+}
+
+.container{
+    display:flex;
+    width:100%;
+    min-height:100vh;
+}
+
+.left{
+    width:35%;
+    background:white;
+    padding:20px;
+    box-shadow: 2px 0 5px rgba(0,0,0,0.1);
+}
+
+.left input, .left textarea{
+    width:95%;
+    padding:8px;
+    border:1px solid #ccc;
+    border-radius:5px;
+    margin-top:5px;
+}
+
+.left label{
+    display:block;
+    margin-top:12px;
+    font-size:14px;
+}
+
+.left button{
+    padding:8px 15px;
+    border:none;
+    background:#333;
+    color:white;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+.left .downloadBtn{
+    background:#0066ff;
+}
+
+.right{
+    flex:1;
+    padding:25px;
+}
+
+#template{
+    background:white;
+    padding:25px;
+    border-radius:10px;
+    box-shadow:0 0 8px rgba(0,0,0,0.2);
+}
+
+#template h1{
+    margin:0;
+}
